@@ -1,0 +1,1 @@
+web: php artisan config:clear && php artisan cache:clear && php artisan view:clear && npm install && npm run build && php artisan migrate --force && php artisan serve --host=0.0.0.0 --port $PORT
